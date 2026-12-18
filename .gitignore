@@ -1,0 +1,14 @@
+node_modules/
+web/dist/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+.env
+.local/
+*.key
+.ruff_cache/
+.pytest_cache/
+*.log
+.DS_Store
+Thumbs.db

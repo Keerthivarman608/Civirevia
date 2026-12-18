@@ -1,0 +1,324 @@
+{
+  "version": "route-v3",
+  "split": {
+    "train": 216,
+    "validation": 72,
+    "test": 72
+  },
+  "template": {
+    "total": 72,
+    "routing": 72,
+    "priority": 72,
+    "languages": {
+      "tanglish": [
+        6,
+        6
+      ],
+      "en": [
+        48,
+        48
+      ],
+      "ta": [
+        6,
+        6
+      ],
+      "hi": [
+        6,
+        6
+      ],
+      "te": [
+        6,
+        6
+      ]
+    },
+    "macro_f1": 1.0,
+    "labels": [
+      "Electricity",
+      "Health",
+      "Police",
+      "Roads",
+      "Sanitation",
+      "Water Supply"
+    ],
+    "matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "critical": 9,
+    "critical_found": 9,
+    "errors": []
+  },
+  "development": {
+    "total": 66,
+    "routing": 66,
+    "priority": 66,
+    "languages": {
+      "English": [
+        24,
+        24
+      ],
+      "Tamil": [
+        12,
+        12
+      ],
+      "Mixed": [
+        18,
+        18
+      ],
+      "Hindi": [
+        6,
+        6
+      ],
+      "Telugu": [
+        6,
+        6
+      ]
+    },
+    "macro_f1": 1.0,
+    "labels": [
+      "Electricity",
+      "Health",
+      "Police",
+      "Roads",
+      "Sanitation",
+      "Water Supply"
+    ],
+    "matrix": [
+      [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        11,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        11
+      ]
+    ],
+    "critical": 5,
+    "critical_found": 5,
+    "errors": []
+  },
+  "fresh": {
+    "total": 54,
+    "routing": 53,
+    "priority": 54,
+    "languages": {
+      "English": [
+        17,
+        18
+      ],
+      "Tamil": [
+        12,
+        12
+      ],
+      "Mixed": [
+        12,
+        12
+      ],
+      "Hindi": [
+        6,
+        6
+      ],
+      "Telugu": [
+        6,
+        6
+      ]
+    },
+    "macro_f1": 0.9814,
+    "labels": [
+      "Electricity",
+      "Health",
+      "Police",
+      "Roads",
+      "Sanitation",
+      "Water Supply"
+    ],
+    "matrix": [
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ],
+    "critical": 4,
+    "critical_found": 4,
+    "errors": [
+      {
+        "text": "A steady stream is coming through the wall of the overhead tank.",
+        "language": "English",
+        "expected": "Water Supply",
+        "predicted": "Electricity",
+        "priority": "NORMAL",
+        "expected_priority": "NORMAL",
+        "check": true
+      }
+    ]
+  },
+  "matching": {
+    "first": 36,
+    "false_match": 0,
+    "pairs": 36,
+    "lexical": 7,
+    "projection": 8,
+    "ranked": 35,
+    "before": 8,
+    "after": 35,
+    "relationships": {
+      "OPEN_CASE_REPEAT": {
+        "count": 9,
+        "before": 8,
+        "after": 8
+      },
+      "SUSPECTED_UNRESOLVED": {
+        "count": 10,
+        "before": 0,
+        "after": 10
+      },
+      "POSSIBLE_RECURRENCE": {
+        "count": 9,
+        "before": 0,
+        "after": 9
+      },
+      "UNCERTAIN_RELATION": {
+        "count": 8,
+        "before": 0,
+        "after": 8
+      }
+    },
+    "errors": [
+      [
+        "C-0005",
+        "OPEN_CASE_REPEAT",
+        "NEEDS_LOCATION_CHECK"
+      ]
+    ]
+  }
+}

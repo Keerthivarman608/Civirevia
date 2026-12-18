@@ -1,0 +1,202 @@
+[
+  [
+    "W-041",
+    "Water Supply",
+    "The pipe near the school gate has a water leak.",
+    "W07",
+    "Lotus School Gate A",
+    "PIPE-W07-014",
+    "2026-12-14T08:30",
+    "2026-12-15T16:00"
+  ],
+  [
+    "W-058",
+    "Water Supply",
+    "School gate pakkathula pipe leak aagudhu.",
+    "W12",
+    "Lotus School Gate A",
+    "PIPE-W12-002",
+    "2026-12-16T08:20",
+    null
+  ],
+  [
+    "E-009",
+    "Electricity",
+    "Streetlamp outside the school is dark.",
+    "W07",
+    "Lotus School Gate A",
+    "LAMP-W07-501",
+    "2026-12-15T19:10",
+    null
+  ],
+  [
+    "S-024",
+    "Sanitation",
+    "Garbage bags are piling up beside the bin.",
+    "W03",
+    "Jade Park",
+    "BIN-W03-006",
+    "2026-12-16T10:20",
+    null
+  ],
+  [
+    "P-012",
+    "Police",
+    "Bicycle theft reported at the market.",
+    "W09",
+    "Maple Stand",
+    "",
+    "2026-12-12T13:00",
+    "2026-12-14T16:35"
+  ],
+  [
+    "H-034",
+    "Health",
+    "Several residents are sick after a meal.",
+    "W02",
+    "Cedar Stop",
+    "",
+    "2026-12-16T07:20",
+    null
+  ],
+  [
+    "R-015",
+    "Roads",
+    "The road is blocked by broken asphalt.",
+    "W05",
+    "Reed Square",
+    "RD-W05-009",
+    "2026-12-14T11:00",
+    null
+  ],
+  [
+    "E-011",
+    "Electricity",
+    "There is an exposed live wire at the transformer.",
+    "W06",
+    "Amber Court",
+    "TX-W06-001",
+    "2026-12-16T11:30",
+    null
+  ],
+  [
+    "R-018",
+    "Roads",
+    "Footpath tiles are loose by the bakery.",
+    "W07",
+    "Lake Street",
+    "",
+    "2026-12-14T12:30",
+    "2026-12-16T07:30"
+  ],
+  [
+    "E-021",
+    "Electricity",
+    "The streetlight flickers after midnight.",
+    "W09",
+    "South Garden",
+    "",
+    "2026-12-12T14:40",
+    "2026-12-14T13:00"
+  ],
+  [
+    "W-063",
+    "Water Supply",
+    "No drinking water at the community hall.",
+    "W01",
+    "Harbour Hall",
+    "",
+    "2026-12-16T15:00",
+    null
+  ],
+  [
+    "P-018",
+    "Police",
+    "Requesting a patrol after repeated bike theft.",
+    "W04",
+    "Market Gate",
+    "",
+    "2026-12-15T16:25",
+    null
+  ],
+  [
+    "H-038",
+    "Health",
+    "Mosquitoes around the playground.",
+    "W03",
+    "Jade Park",
+    "",
+    "2026-12-13T06:50",
+    "2026-12-15T11:22"
+  ],
+  [
+    "S-039",
+    "Sanitation",
+    "Sewage is overflowing outside the library.",
+    "W07",
+    "Lake Street",
+    "",
+    "2026-12-17T06:35",
+    null
+  ],
+  [
+    "R-027",
+    "Roads",
+    "சாலையில் பெரிய பள்ளம் உள்ளது.",
+    "W02",
+    "Cedar Stop",
+    "",
+    "2026-12-17T09:45",
+    null
+  ],
+  [
+    "H-042",
+    "Health",
+    "Clinic la vaccine stock illa.",
+    "W02",
+    "Clinic Gate",
+    "",
+    "2026-12-17T12:24",
+    null
+  ],
+  [
+    "E-023",
+    "Electricity",
+    "A power cut has affected the whole block.",
+    "W05",
+    "Sunset Court",
+    "",
+    "2026-12-17T13:35",
+    "2026-12-17T17:10"
+  ],
+  [
+    "S-046",
+    "Sanitation",
+    "Garbage bags have been left by the gate.",
+    "W10",
+    "Civic Square",
+    "",
+    "2026-12-16T11:00",
+    "2026-12-17T11:07"
+  ],
+  [
+    "S-049",
+    "Sanitation",
+    "சாக்கடை அடைப்பு உள்ளது.",
+    "W03",
+    "Birch Street",
+    "",
+    "2026-12-17T18:42",
+    null
+  ],
+  [
+    "R-031",
+    "Roads",
+    "An uneven pavement is blocking the bus stop.",
+    "W08",
+    "Railway Plaza",
+    "",
+    "2026-12-16T14:15",
+    "2026-12-17T17:26"
+  ]
+]

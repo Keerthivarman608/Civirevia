@@ -1,0 +1,55 @@
+language,department,priority,text
+English,Water Supply,Normal,Tap water in our courtyard comes out orange.
+English,Water Supply,High,Our building has had no drinking water since Sunday.
+English,Water Supply,Normal,A steady stream is coming through the wall of the overhead tank.
+English,Roads,Normal,The sidewalk ends in a steep drop outside the station.
+English,Roads,High,The bridge approach is impassable after the rain.
+English,Roads,Normal,The asphalt has buckled in front of the post office.
+English,Electricity,Critical,An electric cable is exposed at the base of the pole.
+English,Electricity,Normal,Streetlights stay on even in broad daylight.
+English,Electricity,Normal,The lamp was repaired last week but it flickers again.
+English,Sanitation,High,The sewer is overflowing behind our housing block.
+English,Sanitation,Normal,The rubbish collection vehicle keeps missing the last lane.
+English,Sanitation,Normal,Kitchen waste has been tipped beside the playground.
+English,Health,Normal,No nurse has arrived at our clinic this week.
+English,Health,High,Several residents are sick after yesterday's community meal.
+English,Health,Normal,Mosquito larvae are visible in stagnant pools.
+English,Police,Normal,Please arrange a night patrol near the bus depot.
+English,Police,Normal,Someone took the mirrors from three parked scooters.
+English,Police,High,Shopkeepers have received violent threats from a group.
+Tamil,Water Supply,Normal,குழாயில் இருந்து தண்ணீர் கசிகிறது.
+Tamil,Water Supply,High,மேலத்தெருவில் இரண்டு நாட்களாக குடிநீர் வரவில்லை.
+Tamil,Roads,Normal,பள்ளி முன் நடைபாதையில் கற்கள் உடைந்துள்ளன.
+Tamil,Roads,Normal,பேருந்து நிலைய சாலை சேதமடைந்துள்ளது.
+Tamil,Electricity,Normal,நேற்று இரவு முதல் மின்வெட்டு தொடர்கிறது.
+Tamil,Electricity,Critical,மின்கம்பம் அருகே ஒருவருக்கு மின்சாரம் தாக்கியது.
+Tamil,Sanitation,Normal,சந்தை அருகே குப்பைகள் அகற்றப்படவில்லை.
+Tamil,Sanitation,High,வீட்டின் முன் கழிவுநீர் வழிகிறது.
+Tamil,Health,Normal,கிராமத்தில் குழந்தைகளுக்கு காய்ச்சல் பரவுகிறது.
+Tamil,Health,Normal,ஆரம்ப சுகாதார நிலையம் மூடப்பட்டுள்ளது.
+Tamil,Police,Normal,கடையில் பொருட்கள் திருடப்பட்டது.
+Tamil,Police,Normal,தெருவில் இரவு நேர காவல் வேண்டும்.
+Mixed,Water Supply,Normal,School opposite la tap pressure romba low.
+Mixed,Water Supply,High,Hostel la thanni varala since Monday.
+Mixed,Roads,Normal,Sidewalk pakkathula கற்கள் loose ah irukku.
+Mixed,Roads,Normal,Signal la road surface split aayiduchu.
+Mixed,Electricity,Critical,Bus stand la sparking near மின்கம்பம்.
+Mixed,Electricity,Normal,Block 3 la theruvilakku off ah irukku.
+Mixed,Sanitation,Normal,Garbage truck enga street ku varala.
+Mixed,Sanitation,Normal,தெருவில் drain cover missing near park.
+Mixed,Health,Normal,Doctor clinic la medicine supply kammi.
+Mixed,Health,Normal,Enga area la mosquito bites அதிகம்.
+Mixed,Police,Normal,Neighbourhood la cycle theft daily nadakuthu.
+Mixed,Police,Normal,Bus depot la காவல் patrol venum please.
+Hindi,Water Supply,Normal,स्कूल के सामने पानी की पाइप टूट गई है।
+Hindi,Roads,Normal,मंदिर के पास सड़क पर नया गड्ढा दिख रहा है।
+Hindi,Electricity,Critical,खुला तार बस स्टॉप पर लटक रहा है।
+Hindi,Sanitation,Normal,गली की नाली जाम है।
+Hindi,Health,Normal,अस्पताल में दवाइयाँ खत्म हो गई हैं।
+Hindi,Police,Normal,दुकान में रात को चोरी हुई।
+Telugu,Water Supply,Normal,పార్కు వద్ద పైపు పగిలింది.
+Telugu,Roads,Normal,రోడ్డు మధ్యలో పెద్ద గుంత పడింది.
+Telugu,Electricity,Normal,సాయంత్రం మా వీధి దీపం వెలగడం లేదు.
+Telugu,Sanitation,Normal,ఇంటి పక్కన చెత్త వదిలేశారు.
+Telugu,Health,Normal,ఇక్కడ జ్వరం ఉన్నవారు పెరిగారు.
+Telugu,Police,Normal,బజారులో దొంగతనం జరిగింది.
